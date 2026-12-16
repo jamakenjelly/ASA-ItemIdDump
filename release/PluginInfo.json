@@ -1,0 +1,7 @@
+{
+  "FullName": "ItemIdDump",
+  "Description": "Writes the game's master item list (item names and their ID numbers) to item-ids.json once the server has loaded. Read-only.",
+  "Version": 1.0,
+  "MinApiVersion": 2.03,
+  "Dependencies": []
+}
